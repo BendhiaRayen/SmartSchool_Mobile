@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#050714</color>
+    <color name="brand_surface">#0F1324</color>
+    <color name="brand_surface_soft">#151A33</color>
+    <color name="brand_accent">#6A7BFF</color>
+    <color name="brand_secondary">#A1FFED</color>
+    <color name="brand_muted">#8F95B2</color>
+    <color name="brand_gradient_start">#0B1126</color>
+    <color name="brand_gradient_end">#04060F</color>
+    <color name="brand_glass">#26FFFFFF</color>
+    <color name="brand_white">#FFFFFFFF</color>
+    <color name="brand_error">#FF5555</color>
+</resources>

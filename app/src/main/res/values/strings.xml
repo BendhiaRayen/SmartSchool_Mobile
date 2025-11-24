@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">SmartSchool</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="header_platform">SmartSchool platform</string>
+    <string name="header_tagline">Learning ops synchronized</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_projects">Projects</string>
+    <string name="menu_tasks">Tasks</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_logout">Logout</string>
+
+    <string name="home_hero_title">Welcome back, %1$s</string>
+    <string name="home_hero_subtitle">Your school operations, students, and guardians are all in sync.</string>
+    <string name="home_stat_projects">Active projects</string>
+    <string name="home_stat_tasks">Tasks due</string>
+    <string name="home_stat_insights">Smart nudges</string>
+
+    <string name="projects_title">Projects</string>
+    <string name="projects_empty">No projects yet. Start by creating or joining one from the dashboard.</string>
+    <string name="tasks_title">My tasks</string>
+    <string name="tasks_empty">You have no assigned tasks right now.</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_logout">Sign out</string>
+
+    <string name="auth_title">Sign in to SmartSchool</string>
+    <string name="auth_subtitle">Access every project, insight, and guardian update in one place.</string>
+    <string name="auth_mode_login">Login</string>
+    <string name="auth_mode_register">Register</string>
+    <string name="auth_first_name">First name</string>
+    <string name="auth_last_name">Last name</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_primary_login">Sign in</string>
+    <string name="auth_primary_register">Create account</string>
+    <string name="auth_switch_to_login">Already have an account? Sign in</string>
+    <string name="auth_switch_to_register">Need an account? Create one</string>
+    <string name="auth_success">You are in.</string>
+    <string name="action_settings">Settings</string>
+
+
+</resources>
